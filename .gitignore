@@ -1,0 +1,13 @@
+# App Expo
+focusup-app/node_modules/
+focusup-app/.expo/
+focusup-app/dist/
+focusup-app/web-build/
+focusup-app/.env
+
+# IDEs e sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
